@@ -1,0 +1,17 @@
+{
+ "releases": [
+  {
+   "version": "0.2.0",
+   "date": "2026-12-24",
+   "size_mb": 154,
+   "sha256": "25f6ad01a538bf4c3231a3f68665868c6e61f4988f6c1daa54c107bdb37a3e36",
+   "url": "https://github.com/sehzyeon-lab/baekho/releases/latest/download/BAEKHO_Setup.exe",
+   "notes": [
+    "부품마다 설계한 강도만큼 버티고, 넘으면 그 부위가 휘거나 부러집니다. 화면에 걸린 힘과 한계가 나옵니다.",
+    "타이어가 실린 무게만큼 눌립니다.",
+    "새 기록을 세우면 바로 다음 판부터 내 최고 기록과 달립니다. G로 상대를 바꿉니다.",
+    "새 물리에 맞춰 AI 기록을 다시 쟀습니다(오토크로스 66.75초)."
+   ]
+  }
+ ]
+}
