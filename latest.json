@@ -1,6 +1,19 @@
 {
  "releases": [
   {
+   "version": "0.3.1",
+   "date": "2026-12-24",
+   "size_mb": 182,
+   "sha256": "aec9b3cfc374873ca9e18092c63eaaee6ae26773f9be95e5a5734f4ac00d9fcf",
+   "url": "https://github.com/sehzyeon-lab/baekho/releases/latest/download/BAEKHO_Setup.exe",
+   "notes": [
+    "해치가 가속 키만 눌러도 혼자 도는 문제를 고쳤습니다",
+    "패드와 페달의 엑셀·브레이크를 더 세밀하게. 설정에서 조절하고, 바퀴가 한계에 닿기 직전에 패드가 떨립니다",
+    "새 버전이 나오면 첫 화면에서 한 번 눌러 업데이트합니다",
+    "온라인 순위 화면 준비 (순위 서버가 열리면 저절로 켜집니다)"
+   ]
+  },
+  {
    "version": "0.3.0",
    "date": "2026-12-24",
    "size_mb": 182,
