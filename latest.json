@@ -1,6 +1,19 @@
 {
  "releases": [
   {
+   "version": "0.4.0",
+   "date": "2026-12-24",
+   "size_mb": 196,
+   "sha256": "2e87ce98a4a214568dc66fc52abccc8bf71d2a938f5aab05f1441122e2bc4ce9",
+   "url": "https://github.com/sehzyeon-lab/baekho/releases/download/v0.4.0/BAEKHO_Setup.exe",
+   "notes": [
+    "내 차 올리기: 설계 파일을 고르면 먼저 분석해 약한 부품과 잘못된 연결을 보여 주고, 그 차로 달립니다",
+    "설계 대결: 같은 자동 운전이 모든 차를 몰아 순위를 매깁니다",
+    "운전 대결: 같은 차로 친구가 준 기록 파일과 겨룹니다. 조작한 기록은 걸러집니다",
+    "업데이트가 막히면 스스로 다시 시도합니다"
+   ]
+  },
+  {
    "version": "0.3.1",
    "date": "2026-12-24",
    "size_mb": 182,
