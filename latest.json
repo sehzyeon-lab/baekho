@@ -1,6 +1,18 @@
 {
  "releases": [
   {
+   "version": "0.4.1",
+   "date": "2026-12-24",
+   "size_mb": 196,
+   "sha256": "2c3a8232572bee816d30bbb32fefcc25141359eb22daddbad09e3e9fae8ae525",
+   "url": "https://github.com/sehzyeon-lab/baekho/releases/download/v0.4.1/BAEKHO_Setup.exe",
+   "notes": [
+    "날씨 고르기: 맑은 낮, 해질녘, 새벽, 비 갠 뒤. 비 갠 뒤에는 노면이 미끄럽습니다",
+    "플스5 듀얼센스 패드: 브레이크가 실제 페달처럼 뻑뻑해집니다 (설정에서 조절. 진짜 패드 확인 전이라 이상하면 0으로 끄세요)",
+    "자동 운전이 자유 주행과 내구에서 길을 벗어나던 문제를 고쳤습니다"
+   ]
+  },
+  {
    "version": "0.4.0",
    "date": "2026-12-24",
    "size_mb": 196,
