@@ -1,6 +1,19 @@
 {
  "releases": [
   {
+   "version": "0.4.3",
+   "date": "2026-12-25",
+   "size_mb": 196,
+   "sha256": "7dc29b9b2b7ad441bb34b2389f8e432cef5f04ee3f0e7a949100ed44cfb4f214",
+   "url": "https://github.com/sehzyeon-lab/baekho/releases/download/v0.4.3/BAEKHO_Setup.exe",
+   "notes": [
+    "백호 최종 설계 반영: 배터리와 모터를 뺄 수 있는 볼트식 프레임, 330 kg",
+    "차 분석기가 볼트로 떼는 프레임을 이해합니다",
+    "내구 종목에서는 모터 온도를 지키려고 꺾을 때 뒤로 보내는 힘을 끕니다",
+    "AI 기록을 최종 설계로 다시 냈습니다"
+   ]
+  },
+  {
    "version": "0.4.2",
    "date": "2026-12-25",
    "size_mb": 196,
