@@ -1,6 +1,19 @@
 {
  "releases": [
   {
+   "version": "0.5.0",
+   "date": "2026-12-25",
+   "size_mb": 197,
+   "sha256": "e7809d44cac7750ae7ba666aa579bf440198108cfddb0bff6debcca2e495c85a",
+   "url": "https://github.com/sehzyeon-lab/baekho/releases/download/v0.5.0/BAEKHO_Setup.exe",
+   "notes": [
+    "핸들: 빠르게 달릴 때도 더 잘 꺾입니다",
+    "사이드 브레이크를 넣었습니다. 키보드는 스페이스, 패드는 X",
+    "푸석한 흙에서 브레이크가 지나치게 세던 문제를 고쳤습니다",
+    "물리가 바뀌어 예전 버전에서 만든 대결 기록 파일은 옛 버전으로 나옵니다"
+   ]
+  },
+  {
    "version": "0.4.3",
    "date": "2026-12-25",
    "size_mb": 196,
