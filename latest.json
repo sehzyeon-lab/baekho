@@ -1,6 +1,18 @@
 {
  "releases": [
   {
+   "version": "0.9.1",
+   "date": "2026-12-28",
+   "size_mb": 275,
+   "sha256": "658d9985f1b4e4caff6b9c0fa66285ed9b2599cb321b12c23fae8423043bdea8",
+   "url": "https://github.com/sehzyeon-lab/baekho/releases/download/v0.9.1/BAEKHO_Setup.exe",
+   "notes": [
+    "브레이크를 끝까지 밟아도 핸들이 듣습니다. 바퀴가 잠기지 않게 잡아 주는 ABS를 넣었습니다. 사람이 몰 때 늘 켜져 있고, 사이드 브레이크는 예전처럼 뒷바퀴를 잠급니다",
+    "멈추는 거리도 짧아졌습니다(흙길과 아스팔트에서 6~9%). 푸석한 흙에서만 조금 길어집니다",
+    "실시간 대결은 같은 버전끼리만 됩니다. 친구와 함께 업데이트하세요"
+   ]
+  },
+  {
    "version": "0.9.0",
    "date": "2026-12-28",
    "size_mb": 275,
